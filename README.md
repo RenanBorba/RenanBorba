@@ -22,7 +22,7 @@ Enthusiast in the field of technology, 29 years old. 🚀
 
 <!--[![RenanBorba's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=RenanBorba&theme=dark&layout=compact&hide=issues,contribs)](https://github.com/RenanBorba?tab=repositories)-->
 
-![GitHub Stats](https://ghstats.dev/api/card?username=RenanBorba&hide=prs,issues,streak,week,trend&bg=0D1117&text=C9D1D9&title_color=58A6FF&icon_color=58A6FF&border_color=30363D&border_radius=6&show_icons=true&show_ring=true)
+<!--[![GitHub Stats](https://ghstats.dev/api/card?username=RenanBorba&hide=prs,issues,streak,week,trend&bg=0D1117&text=C9D1D9&title_color=58A6FF&icon_color=58A6FF&border_color=30363D&border_radius=6&show_icons=true&show_ring=true)-->
 
 ---
 
